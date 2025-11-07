@@ -1,0 +1,52 @@
+# Build outputs
+dist
+.wrangler
+.output
+.vercel
+.netlify
+.vinxi
+.packlet
+.artifacts
+.gpr
+app.config.timestamp_*.js
+app.config.timestamp_*.js
+
+# Environment
+.env
+.env*.local
+
+# Dependencies
+node_modules/
+
+# Package manager lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+bun.lockb
+shrinkwrap.yaml
+.turbo/
+nx.json
+npm-shrinkwrap.json
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+*.launch
+.settings/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Temporary files and directories
+gitignore
+.temp/
+temp/
+*.tmp
+*.temp
+
+# Wakatime
+.wakatime-project
+
